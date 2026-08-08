@@ -15,7 +15,7 @@ Currently, I am focused on learning C, Python, web development, and DevOps tools
 
 
 ## Bio
-👨‍💻 I'm currently working on a Waste Management Project  
+👨‍💻 I'm currently working on a Project  
 
 🧠 I'm currently learning Node.js and MongoDB  
 
